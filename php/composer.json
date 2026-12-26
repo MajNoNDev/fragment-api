@@ -1,0 +1,13 @@
+{
+  "name": "samaritan/api-client",
+  "version": "1.0.0",
+  "autoload": {
+    "files": [
+      "Samaritan.php"
+    ]
+  },
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*"
+  }
+}
