@@ -1,5 +1,7 @@
 # Fragment API — Telegram Stars, Premium, Gifts & NFT API
 
+English | [فارسی](README.fa.md) | [Русский](README.ru.md)
+
 Automatic Fragment API clients in Python, Node.js and PHP for buying Telegram Stars, Telegram Premium, collectible gifts, NFTs, usernames and +888 numbers, sending TON, renting gifts and selling channels — powered by the Samaritan API.
 
 Keywords: fragment api, telegram api, telegram stars api, telegram premium api, telegram gifts api, nft api, ton api, fragment.com, portals, mrkt, getgems.
