@@ -42,3 +42,7 @@ print_r($api->getNftsSearch(["collection" => "Loot Bag", "limit" => 5]));
 У каждого эндпоинта есть именованный метод. Параметры запроса передаются в `params`, тело JSON — в `body`.
 
 Полная документация: https://api.dev-o.ir/docs
+
+## Примеры
+
+Готовые примеры для каждого эндпоинта, сгруппированные по продуктам, в `python/examples/`, `node/examples/` и `php/examples/`: `balance`, `stars`, `premium`, `ads`, `gifts`, `nft`, `usernames`, `numbers`, `ton`, `wallet`, `giveaway`, `rental`, `channels`, `cashout`, `callbacks`. Замените `YOUR_TOKEN` своим токеном и запустите файл, например `python3 python/examples/stars.py`.

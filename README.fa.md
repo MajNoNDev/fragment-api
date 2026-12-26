@@ -42,3 +42,7 @@ print_r($api->getNftsSearch(["collection" => "Loot Bag", "limit" => 5]));
 هر اندپوینت یک متد با نام مشخص دارد. پارامترهای کوئری در `params` و بدنه JSON در `body` قرار می‌گیرند.
 
 مستندات کامل: https://api.dev-o.ir/docs
+
+## مثال‌ها
+
+مثال آماده برای همه اندپوینت‌ها، دسته‌بندی‌شده بر اساس محصول، در `python/examples/` و `node/examples/` و `php/examples/`: `balance`، `stars`، `premium`، `ads`، `gifts`، `nft`، `usernames`، `numbers`، `ton`، `wallet`، `giveaway`، `rental`، `channels`، `cashout`، `callbacks`. توکن خودت را جای `YOUR_TOKEN` بگذار و فایل را اجرا کن، مثلاً `python3 python/examples/stars.py`.

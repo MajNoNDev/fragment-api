@@ -42,3 +42,7 @@ print_r($api->getNftsSearch(["collection" => "Loot Bag", "limit" => 5]));
 Every endpoint has a named method. Query parameters go in `params`, JSON bodies go in `body`.
 
 Full documentation: https://api.dev-o.ir/docs
+
+## Examples
+
+Ready-to-run examples for every endpoint, grouped by product, in `python/examples/`, `node/examples/` and `php/examples/`: `balance`, `stars`, `premium`, `ads`, `gifts`, `nft`, `usernames`, `numbers`, `ton`, `wallet`, `giveaway`, `rental`, `channels`, `cashout`, `callbacks`. Replace `YOUR_TOKEN` with your token and run the file, for example `python3 python/examples/stars.py`.
